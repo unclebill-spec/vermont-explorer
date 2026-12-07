@@ -2,6 +2,9 @@
 
 Newest first. Times are ET.
 
+## 2026-12-07
+- 16:52 ET: Weekly sweep 2026-12-07: +0 new, -10 sold/off-market, 7 price drops, 7 price changes; perm RN jobs 216->215 (UVM Health 74 kept from Nov 30 because its career site failed; marked stale) (weekly sweep r29-2026-12-07)
+
 ## 2026-11-30
 - 20:51 ET: Listings refresh r28: +0 new, -0 sold/off-market, 0 price drops, 0 price changes; bigland/cavefalls/perm refreshed (r28-2026-12-01)
 
