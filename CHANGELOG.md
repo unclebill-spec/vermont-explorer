@@ -2,6 +2,9 @@
 
 Newest first. Times are ET.
 
+## 2026-12-10
+- 10:24 ET: Weekly sweep 2026-12-08 (resumed Dec 10): +0 new, -2 sold/off-market (352 Deslandes Road Westfield off-market, 3668 VT Route 103 North Chester sold); perm RN jobs on map 360->364 (Mt. Ascutney/Dartmouth Health 14 kept from Dec 7 because its career site timed out; UVM Health 74 kept, stale)
+
 ## 2026-12-07
 - 16:52 ET: Weekly sweep 2026-12-07: +0 new, -10 sold/off-market, 7 price drops, 7 price changes; perm RN jobs 216->215 (UVM Health 74 kept from Nov 30 because its career site failed; marked stale) (weekly sweep r29-2026-12-07)
 
